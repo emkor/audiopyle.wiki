@@ -7,4 +7,8 @@ I'm assuming you are working on some Linix distribution, since developing Python
 - intellij idea (preffered - ultimate) with python plugin installed
 
 ## Set up a project
-- TO DO
+- checkout project from github; go to preffered directory and: `git clone https://github.com/emkor/audiopyle.git`
+- run intellij, click on import project, select folder with checkout-ed audiopyle
+- select installed Python 2.7.X as project SDK
+- set up project in intellij with File -> Project Settings -> Modules so it looks like on screen below:
+![scrn](http://i.imgur.com/An7VpGF.png)
