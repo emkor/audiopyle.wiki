@@ -14,4 +14,5 @@ I'm assuming you are working on some Linix distribution, since developing Python
 - run intellij, click on import project, select folder with checkout-ed audiopyle
 - select installed Python 2.7.X as project SDK
 - set up project in intellij with File -> Project Settings -> Modules so it looks like on screen below:
+
 ![scrn](http://i.imgur.com/An7VpGF.png)
