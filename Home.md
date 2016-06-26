@@ -1,1 +1,5 @@
-Welcome to the audiopyle wiki!
+# Welcome to the audiopyle wiki!
+![audiopyle logo](http://i.imgur.com/cFLxX7E.png)
+
+Getting started:
+- [Useful links](https://github.com/emkor/audiopyle/wiki/Getting-started:-useful-links)
