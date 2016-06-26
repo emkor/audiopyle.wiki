@@ -6,6 +6,11 @@ I'm assuming you are working on some Linix distribution, since developing Python
 - docker: [https://docs.docker.com/engine/installation/linux/ubuntulinux/](https://docs.docker.com/engine/installation/linux/ubuntulinux/)
 - intellij idea (preffered - ultimate) with python plugin installed
 
+## Optional: ZSH and oh-my-zsh
+- very helpful framework to work with Linux terminal
+- install ZSH: [https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH#installing-zsh](https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH#installing-zsh)
+- install oh-my-zsh: [https://github.com/robbyrussell/oh-my-zsh#basic-installation](https://github.com/robbyrussell/oh-my-zsh#basic-installation)
+
 ## Set up a project (WIP)
 - checkout project from github; go to preffered directory and: 
 
