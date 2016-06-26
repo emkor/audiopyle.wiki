@@ -6,7 +6,7 @@ I'm assuming you are working on some Linix distribution, since developing Python
 - docker: [https://docs.docker.com/engine/installation/linux/ubuntulinux/](https://docs.docker.com/engine/installation/linux/ubuntulinux/)
 - intellij idea (preffered - ultimate) with python plugin installed
 
-## Set up a project
+## Set up a project (WIP)
 - checkout project from github; go to preffered directory and: 
 
 `git clone https://github.com/emkor/audiopyle.git`
