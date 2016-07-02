@@ -11,7 +11,7 @@ Create interactive **container**; use your own **image**
 
 Start it.
 
-`docker start containerName'
+`docker start containerName`
  
 Start bash session on your container.
 
