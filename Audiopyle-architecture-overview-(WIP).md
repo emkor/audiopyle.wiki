@@ -1,11 +1,11 @@
 ## Work in progress
 
-### Single audiopyle system consists of three custom components:
+Single audiopyle system consists of three custom components:
 - coordinator
 - xtracter
 - persister
 
-### and needs four external components to work:
+nd needs four external components to work:
 - one or more Backblaze B2 buckets
 - one Redis instance for task queue
 - one Redis instance for analysis result cache
