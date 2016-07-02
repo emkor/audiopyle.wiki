@@ -13,4 +13,5 @@ and needs following four external components to work:
 
 The diagram below shows basic physical architecture overview:
 ![physical architecture overview](http://i.imgur.com/L4KF3hQ.png)
+Bigger image: [physical architecture overview](http://i.imgur.com/L4KF3hQ.png)
 
