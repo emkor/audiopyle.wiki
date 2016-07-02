@@ -1,5 +1,5 @@
 # Welcome to the audiopyle wiki!
-![audiopyle logo](http://i.imgur.com/cFLxX7E.png)
+![audiopyle logo](http://i.imgur.com/NDGeQg5.png)
 
 Getting started:
 - [Useful links](https://github.com/emkor/audiopyle/wiki/Getting-started:-useful-links)
