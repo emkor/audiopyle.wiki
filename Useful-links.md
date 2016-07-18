@@ -15,4 +15,4 @@
 - Chrome music lab experiment - nice tool to learn music scales etc. [https://musiclab.chromeexperiments.com/Experiments](https://musiclab.chromeexperiments.com/Experiments)
 
 ### Architecture, design, patterns etc.
-- Bible-like article pointing out how to design project and app-deployment: [http://12factor.net](http://12factor.net) 
+- Bible-like article pointing out how to design project and app-deployment: [The twelve-factor app](http://12factor.net) 
