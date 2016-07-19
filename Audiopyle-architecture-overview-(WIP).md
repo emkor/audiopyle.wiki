@@ -12,10 +12,17 @@ and needs following four external components to work:
 - MySQL for persisting analysis results (single instance)
 
 The diagram below shows basic physical architecture overview:
-![physical architecture overview](http://i.imgur.com/a2BJdBJ.png)
-Bigger image: [physical architecture overview](http://i.imgur.com/a2BJdBJ.png)
+![basic physical architecture overview](http://i.imgur.com/L4KF3hQ.png)
+For bigger image click here: [basic physical architecture overview](http://i.imgur.com/L4KF3hQ.png)
 
 Allocating docker containers across available VPSs is not a problem - all of the apps may be located at separate VPSs or may be combined together.
+
+In case development goes little further, there will be need to have centralized logs and some performance monitoring. The below diagram - more detailed - shows how it should conceptually work. The choose of implementations may change over time.
+
+![physical architecture overview](http://i.imgur.com/3SEU8bU.png)
+For bigger image click here: [physical architecture overview](http://i.imgur.com/3SEU8bU.png)
+
+The gray arrows shows communication without need of further development from our side - the APIs are built-in within docker.
 
 Flow chart - TO DO
 Logical packages / dependencies diagram - TO DO
