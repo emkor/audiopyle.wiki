@@ -1,5 +1,7 @@
 ## Work in progress
 
+### Audiopyle system - basics
+
 Single audiopyle system consists of three custom components:
 - coordinator (single instance)
 - xtracter (multiple intances)
@@ -17,7 +19,9 @@ For bigger image click here: [basic physical architecture overview](http://i.img
 
 Allocating docker containers across available VPSs is not a problem - all of the apps may be located at separate VPSs or may be combined together.
 
-In case development goes little further, there will be need to have centralized logs and some performance monitoring. The below diagram - more detailed - shows how it should conceptually work. The choose of implementations may change over time.
+### Centralized logs, performance monitoring - concepts for future
+
+In case development goes little further, there will be urgent need to have logs centralized and gather some performance monitoring for each container. The diagram below casts more light on how it should conceptually work. The choose of implementations may change over time.
 
 ![physical architecture overview](http://i.imgur.com/3SEU8bU.png)
 For bigger image click here: [physical architecture overview](http://i.imgur.com/3SEU8bU.png)
