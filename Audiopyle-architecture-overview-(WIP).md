@@ -12,8 +12,8 @@ and needs following four external components to work:
 - MySQL for persisting analysis results (single instance)
 
 The diagram below shows basic physical architecture overview:
-![physical architecture overview](http://i.imgur.com/L4KF3hQ.png)
-Bigger image: [physical architecture overview](http://i.imgur.com/L4KF3hQ.png)
+![physical architecture overview](http://i.imgur.com/a2BJdBJ.png)
+Bigger image: [physical architecture overview](http://i.imgur.com/a2BJdBJ.png)
 
 Allocating docker containers across available VPSs is not a problem - all of the apps may be located at separate VPSs or may be combined together.
 
