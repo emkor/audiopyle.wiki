@@ -18,24 +18,19 @@ I'm assuming you are working on some Linix distribution, since developing Python
 
 - run intellij, click on import project, select folder with checkout-ed audiopyle
 - go to File -> Project Settings -> Project, select installed Python 2.7.X as project SDK:
-![projectSettings](http://i.imgur.com/QRfPjah.png) 
+![projectSettings](http://i.imgur.com/QRfPjah.png)
+[Image](http://i.imgur.com/QRfPjah.png)
 
 - add following modules and mark them as sources root as on screenshots:
 ![commonsModule](http://i.imgur.com/m9Cll9R.png)
+[Image](http://i.imgur.com/m9Cll9R.png)
 ![coodinatorModule](http://i.imgur.com/Kk8CgXJ.png)
+[Image](http://i.imgur.com/Kk8CgXJ.png)
 ![xtracterModule](http://i.imgur.com/XrmqJhQ.png)
+[Image](http://i.imgur.com/XrmqJhQ.png)
 
 - add dependency on commons for xtracter module:
 ![xtracterModuleDeps](http://i.imgur.com/y1MKeXF.png)
+[Image](http://i.imgur.com/y1MKeXF.png)
 
-## Set up tests configuration
-In order to run tests within IntelliJ, you have to set up environment for them - audiopyle needs some specific env variables set:
-- AUDIOPYLE_HOME pointing to the dir with project checked-out
-- VAMP_PATH pointing to dir with downloaded VAMP plugins - you can download them by executing download_vamp_plugins.py.
-
-Screenshot below shows my configuration for running xtracter tests:
-![testConf](http://i.imgur.com/mMHoq7v.png)
-
-To change configuration to run other tests, simply change Target field.
-
-Now you should be able to run tests with F10.
+Now you should be ready to develop!
