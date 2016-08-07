@@ -11,6 +11,10 @@ I'm assuming you are working on some Linix distribution, since developing Python
 - install ZSH: [https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH#installing-zsh](https://github.com/robbyrussell/oh-my-zsh/wiki/Installing-ZSH#installing-zsh)
 - install oh-my-zsh: [https://github.com/robbyrussell/oh-my-zsh#basic-installation](https://github.com/robbyrussell/oh-my-zsh#basic-installation)
 
+## Optional: fzf
+- nice tool for searching terminal commmand history
+- install fzf using git: [https://github.com/junegunn/fzf#using-git-recommended](https://github.com/junegunn/fzf#using-git-recommended) 
+
 ## Set up a project
 - checkout project from github; go to preffered directory and: 
 
