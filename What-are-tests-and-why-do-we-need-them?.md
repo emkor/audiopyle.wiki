@@ -25,7 +25,7 @@ Mocks are, lets say - artificial objects that mimics real ones. Or do just what 
 - Next line is actually calling the REAL FeatureExtractor isntance. I'm calling `self.feature_extractor.extract(test_file_audio_meta)` and store the results. How can I be sure that extractor actually uses that fancy-mock-thing and extracts features using only one plugin? I have passed it earlier as dependency - remember this line? `FeatureExtractor(plugin_provider=self.mock_plugin_provider, segment_provider=test_segment_provider)` - here I gave the mock to the extractor, so the extractor uses my mock internally. **This is called Dependency Injection pattern.**
 - The last line: `assert_that(features).is_not_empty()` is just a check if extractor returned anything and the exception did not occur.
 
-And why is this called an integration test? First thing - the segment provider is real, the feature extractor is real - so we test more than one code unit. Second thing - part of environment is real - we read actual file.
+And why is this called an integration test? First thing - the segment provider is real, the feature extractor is real - so we test more than one code unit. Second thing - part of environment is real - we read actual file and perform real feature extraction on it.
 
 ## Dependency injection (TO DO)
 Nice and simple answer: http://stackoverflow.com/a/130862
