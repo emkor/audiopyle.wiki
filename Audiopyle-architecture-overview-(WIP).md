@@ -28,5 +28,11 @@ For bigger image click here: [physical architecture overview](http://i.imgur.com
 
 The gray arrows shows communication without need of further development from our side - the APIs are built-in within docker.
 
+### Phase IIa: Feature post-processing
+
+Next step would be to post-process features we are extracting and add some labels for future Machine Learning. So now we would want to have nice overview of feature values - which will be handled be Visualizer module, and the metadata for analyzed tracks (album, year, tags etc.) - will be downloaded by Scraper. Below you can find diagram illustrating flow:
+![phaseIIa physical architecture overview](http://i.imgur.com/m85mOAl.png)
+For bigger image click here: [physical architecture overview](http://i.imgur.com/m85mOAl.png)
+
 Flow chart - TO DO
 Logical packages / dependencies diagram - TO DO
