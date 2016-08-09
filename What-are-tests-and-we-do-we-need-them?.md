@@ -18,8 +18,7 @@ In our project, we are using mostly units (where environment is mostly mocked), 
 ## Mocked? What?
 Mocks are, lets say - artificial objects that mimics real ones. Or do just what we told them to do. Quick example - we have integration test for FeatureExtractor class in our project and it looks like this:
 
-`
-class FeatureExtractorIntegrationTest(unittest.TestCase):`
+`class FeatureExtractorIntegrationTest(unittest.TestCase):`
     `def setUp(self):`
         `self.mock_plugin_provider = Mock()`
         `test_segment_provider = LocalAudioSegmentProvider(XtracterUtils.get_test_resources_path())`
@@ -34,8 +33,7 @@ class FeatureExtractorIntegrationTest(unittest.TestCase):`
                                          `bit_depth=16)`
         `self.mock_plugin_provider.get_all_plugins.return_value = [VampyPluginProvider().get_all_plugins()[0]]`
         `features = self.feature_extractor.extract(test_file_audio_meta)`
-        `assert_that(features).is_not_empty()
-`
+        `assert_that(features).is_not_empty()`
 
 What happens there? Let's analyze the code. 
 - In setUp method (which is called before each test method), we have: `self.mock_plugin_provider = Mock()` which tells that our `self.mock_plugin_provider` is not a real object (it's mock) and by default will not do  anything when called.
