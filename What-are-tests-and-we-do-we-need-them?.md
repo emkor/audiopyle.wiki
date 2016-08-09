@@ -16,7 +16,7 @@ Google is your friend. Good example of test categories: http://www.seguetech.com
 In our project, we are using mostly units (where environment is mostly mocked), integration (parts are mocked) and system tests (whole system is real).
 
 ## Mocked? What?
-Mocks are, lets say - artificial objects that mimics real ones. Or do just what we told them to do. Quick example - we have integration test for FeatureExtractor class in our project and it looks like this (yeah, you can scroll down):
+Mocks are, lets say - artificial objects that mimics real ones. Or do just what we told them to do. Quick example - we have integration test for FeatureExtractor class in our project and it looks like this (_yeah, you can scroll down to one-by-line analysis_):
 
 `class FeatureExtractorIntegrationTest(unittest.TestCase):`
     `def setUp(self):`
