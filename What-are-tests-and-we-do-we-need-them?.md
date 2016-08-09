@@ -23,9 +23,9 @@ Mocks are, lets say - artificial objects that mimics real ones. Or do just what 
         self.mock_plugin_provider = Mock()
         test_segment_provider = LocalAudioSegmentProvider(XtracterUtils.get_test_resources_path())
         self.feature_extractor = FeatureExtractor(plugin_provider=self.mock_plugin_provider,
-                                                  segment_provider=test_segment_provider)
+                                                  segment_provider=test_segment_provider)`
 
-    def test_should_analyze_with_first_plugin(self):
+`    def test_should_analyze_with_first_plugin(self):
         test_file_audio_meta = AudioMeta(filename="102bpm_drum_loop_mono_44.1k.wav",
                                          channels_count=1,
                                          sample_rate=44100,
