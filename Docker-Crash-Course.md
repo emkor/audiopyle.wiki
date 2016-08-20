@@ -21,3 +21,5 @@ Over time images that failed to build and unused containers will consume your di
 `docker rm $(docker ps -a -q)` will take care of containers. To erase untagged images use  
 `docker rmi $(docker images | grep "^<none>" | awk "{print $3}")`.
 These commands work in bash, and may or may not work in different shell.
+
+Commands useful for debugging locally: `docker inspect container-name` will yield information about given container and `docker logs container-name` which is pretty self-explanatory.
