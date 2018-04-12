@@ -1,5 +1,5 @@
 VAMP plugins support two basic feature types:
-- Variable step features, structured as list of dictionaries:
+- Variable step features, structured as list of dictionaries, where timestamp and values are required and label is optional parameter:
 ```
 [
     {
