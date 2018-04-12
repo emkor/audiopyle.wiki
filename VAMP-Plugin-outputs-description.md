@@ -873,41 +873,116 @@
         - Usefulness: 0
 
 ### vamp-libxtract:amdf
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  512
+- Parameter (default):
+    - (None)
 - Outputs:
-    - amdf
-    - asdf
+    - amdf (Average Magnitude Difference Function)
+        - Description: Extract the AMDF of an audio signal
+        - Comment: ?
+        - Usefulness: 1?
+    - asdf (Average Squared Difference Function)
+        - Description: Extract the ASDF of an audio signal
+        - Comment: ?
+        - Usefulness: 1?
 
 ### vamp-libxtract:autocorrelation
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  512
+- Parameter (default):
+    - (None)
 - Outputs:
     - autocorrelation
+        - Description: Extract the autocorrelation of an audio signal
+        - Comment: ?
+        - Usefulness: 1?
 
 ### vamp-libxtract:average_deviation
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - average_deviation
+        - Description: Extract the average deviation of a range of values
+        - Comment: ?
+        - Usefulness: 1?
 
 ### vamp-libxtract:bark_coefficients
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - bark_coefficients
+        - Description: Extract bark coefficients from an audio spectrum
+        - Comment: ? Row range 1-26, don't know if it's frequency range
+        - Usefulness: 2
 
 ### vamp-libxtract:crest
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
-    - crest
+    - crest (Spectral Crest Measure)
+        - Description: Extract Spectral Crest Measure from an audio spectrum
+        - Comment: Almost flat through whole song up to the end, where higher-frequency noise is visible
+        - Usefulness: 1
 
 ### vamp-libxtract:dct
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  512
+- Parameter (default):
+    - (None)
 - Outputs:
-    - dct
+    - dct (Discrete Cosine Transform)
+        - Description: Extract DCT of an audio signal
+        - Comment: ?
+        - Usefulness: 1?
 
 ### vamp-libxtract:f0
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  512
+- Parameter (default):
+    - (None)
 - Outputs:
-    - f0
+    - f0 (Fundamental Frequency)
+        - Description: Extract Fundamental Frequency of an audio signal
+        - Comment: Weird way: fundamental frequency is detected at almost the end of the track (441 Hz), throughout the track it's 0 
+        - Usefulness: 1
 
 ### vamp-libxtract:failsafe_f0
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  512
+- Parameter (default):
+    - (None)
 - Outputs:
     - failsafe_f0
+        - Description: Extract Fundamental Frequency of an audio signal
+        - Comment: Same as f0
+        - Usefulness: 1
 
 ### vamp-libxtract:flatness
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  512
+- Parameter (default):
+    - (None)
 - Outputs:
     - flatness
+        - Description: Extract the spectral flatness of an audio spectrum
+        - Comment: Similar to crest output
+        - Usefulness: 1
 
 ### vamp-libxtract:harmonic_spectrum
 - Outputs:
