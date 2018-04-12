@@ -21,3 +21,7 @@
 #### Signal processing glossary
 - Constant-Q, constant-Q transform - transforms a signal data series to the frequency domain; think of it as of these [fancy frequency-bar-charts in your music player](https://learn.adafruit.com/fft-fun-with-fourier-transforms/background)
 - Spectrogram - 3D chart containing [time-frequency-volume](https://goo.gl/images/bvCULz) of a song 
+- [RMS](http://myhometheater.homestead.com/rms.html) - the peak value is the highest voltage that the waveform will ever reach, like the peak is the highest point on a mountain. The RMS (Root-Mean-Square) value is the effective value of the total waveform. It is really the area under the curve.
+- BPM - beats per minute, used to express song tempo
+- tuning frequency - ?
+- chromagram - ?
