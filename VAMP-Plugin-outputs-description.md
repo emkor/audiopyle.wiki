@@ -1343,25 +1343,76 @@
         - Usefulness: 2
 
 ### vamp-libxtract:tonality
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - tonality
+        - Description: Extract the tonality of an audio spectrum
+        - Comment: List of all 0s(?)
+        - Usefulness: 0
 
 ### vamp-libxtract:tristimulus_1
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Peak Threshold (10.0 %)
+    - Harmonic Threshold (0.1)
 - Outputs:
     - tristimulus_1
+        - Description: Extract the tristimulus (type I) of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:tristimulus_2
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Peak Threshold (10.0 %)
+    - Harmonic Threshold (0.1)
 - Outputs:
     - tristimulus_2
+        - Description: Extract the tristimulus (type II) of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:tristimulus_3
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Peak Threshold (10.0 %)
+    - Harmonic Threshold (0.1)
 - Outputs:
     - tristimulus_3
+        - Description: Extract the tristimulus (type III) of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:variance
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - variance
+        - Description: Extract the variance of a range of values
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:zcr
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  512
+- Parameter (default):
+    - (None)
 - Outputs:
     - zcr
+        - Description: Extract the zero crossing rate of an audio signal
+        - Comment: 2d function
+        - Usefulness: 1
