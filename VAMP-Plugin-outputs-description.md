@@ -985,120 +985,362 @@
         - Usefulness: 1
 
 ### vamp-libxtract:harmonic_spectrum
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Peak threshold (10.0 %)
+    - Harmonic threshold (0.1)
 - Outputs:
     - amplitudes
+        - Description: Extract the harmonics from an audio spectrum
+        - Comment: 3D harmonics, rows 0-256
+        - Usefulness: 1
 
 ### vamp-libxtract:highest_value
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - highest_value
+        - Description: Extract the highest value from a given range
+        - Comment: 2D function
+        - Usefulness: 1
 
 ### vamp-libxtract:irregularity_j
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - irregularity_j
+        - Description: Extract the irregularity (type I) of an audio spectrum
+        - Comment: 2D function
+        - Usefulness: 2
 
 ### vamp-libxtract:irregularity_k
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - irregularity_k
+        - Description: Extract the irregularity (type II) of an audio spectrum
+        - Comment: 2D function
+        - Usefulness: 2
 
 ### vamp-libxtract:kurtosis
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - kurtosis
+        - Description: Extract the kurtosis of a range of values
+        - Comment: 2D function
+        - Usefulness: 2
 
 ### vamp-libxtract:loudness
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - loudness
+        - Description: Extract the loudness of an audio signal from its spectrum
+        - Comment: 2D function
+        - Usefulness: 2
 
 ### vamp-libxtract:lowest_value
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - lowest_value
+        - Description: Extract the lowest value from a given range
+        - Comment: 2D function
+        - Usefulness: 1
 
 ### vamp-libxtract:mean
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - mean
+        - Description: Extract the mean of a given range
+        - Comment: 2D function
+        - Usefulness: 1
 
 ### vamp-libxtract:mfcc
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Minimum frequency (80.0 Hz)
+    - Maximum frequency (18000.0 Hz)
+    - \# Mel Frequency Bands (40)
+    - Lowest coefficient returned  (0)
+    - Highest coefficient returned  (20)
+    - MFCC Type  (Equal Gain)
 - Outputs:
     - mfcc
+        - Description: Extract MFCC from an audio spectrum
+        - Comment: 3D function
+        - Usefulness: 1
 
 ### vamp-libxtract:noisiness
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Peak Threshold  (10.0 %)
+    - Harmonic Threshold (0.1)
 - Outputs:
     - noisiness
+        - Description: Extract MFCC from an audio spectrum
+        - Comment: Zero values(!)
+        - Usefulness: 0
 
 ### vamp-libxtract:nonzero_count
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Peak Threshold  (10.0 %)
 - Outputs:
     - nonzero_count
+        - Description: Extract the number of non-zero elements in an input spectrum
+        - Comment: 2d function
+        - Usefulness: 0
 
 ### vamp-libxtract:odd_even_ratio
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Peak Threshold  (10.0 %)
+    - Harmonic Threshold  (0.1)
 - Outputs:
     - odd_even_ratio
+        - Description: Extract the odd-to-even harmonic ratio of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:peak_spectrum
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Peak Threshold  (10.0 %)
 - Outputs:
     - amplitudes
+        - Description: Extract the spectral peaks from an audio spectrum
+        - Comment: 3d function
+        - Usefulness: 1
 
 ### vamp-libxtract:rms_amplitude
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  512
+- Parameter (default):
+    - (None)
 - Outputs:
     - rms_amplitude
+        - Description: Extract the RMS amplitude of an audio signal
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:rolloff
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Rolloff Threshold (90.0 %)
 - Outputs:
     - rolloff
+        - Description: Extract the rolloff point of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:sharpness
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - sharpness
+        - Description: Extract the spectral sharpness of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:skewness
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - skewness
+        - Description: Extract the skewness of a range of values
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:smoothness
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - smoothness
+        - Description: Extract the smoothness of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:spectral_centroid
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - spectral_centroid
+        - Description: Extract the spectral centroid of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:spectral_inharmonicity
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - Peak Threshold  (10.0 %)
 - Outputs:
     - spectral_inharmonicity
+        - Description: Extract the inharmonicity of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:spectral_kurtosis
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - spectral_kurtosis
+        - Description: Extract the kurtosis of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:spectral_skewness
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - spectral_skewness
+        - Description: Extract the skewness of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:spectral_slope
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - spectral_slope
+        - Description: Extract the spectral slope of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:spectral_standard_deviation
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - spectral_standard_deviation
+        - Description: Extract the standard deviation of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:spectral_variance
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - spectral_variance
+        - Description: Extract the variance of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:spectrum
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  512
+- Parameter (default):
+    - Type (Magnitude Spectrum)
+    - Include DC (False)
+    - Normalise (False)
 - Outputs:
     - amplitudes
+        - Description: Extract the variance of an audio spectrum
+        - Comment: 3d function
+        - Usefulness: 2
 
 ### vamp-libxtract:spread
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - spread
+        - Description: Extract the spectral spread of an audio spectrum
+        - Comment: 2d function
+        - Usefulness: 3
 
 ### vamp-libxtract:standard_deviation
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - standard_deviation
+        - Description: Extract the standard deviation of a range of values
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:sum
+- URL:        https://github.com/jamiebullock/LibXtract
+- Block size: 1024
+- Step size:  1024
+- Parameter (default):
+    - (None)
 - Outputs:
     - sum
+        - Description: Extract the sum of values in a given range
+        - Comment: 2d function
+        - Usefulness: 2
 
 ### vamp-libxtract:tonality
 - Outputs:
